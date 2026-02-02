@@ -1,0 +1,10 @@
+OG_MissionName,OG_MissionId,NEW_MissionName,NEW_MissionId,ColumnTemplateId,ColumnTemplateName
+Release 25.6,59,Release 25.6 Duplicate,66,129,Sim: Service Level
+Release 25.6,59,Release 25.6 Duplicate,66,130,Sim: Lag
+Release 25.6,59,Release 25.6 Duplicate,66,131,Sim: LT Selector
+Release 25.6,59,Release 25.6 Duplicate,66,132,Sim: Supply LT Input
+Release 25.6,59,Release 25.6 Duplicate,66,133,Sim: Supply LT Deviation Input
+Release 25.6,59,Release 25.6 Duplicate,66,159,Input test
+Release 25.6,59,Release 25.6 Duplicate,66,160,Conditional Availability Test 1
+Release 25.6,59,Release 25.6 Duplicate,66,161,Conditional Availability Test 2
+Release 25.6,59,Release 25.6 Duplicate,66,162,ag grid test

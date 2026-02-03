@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment Variables (Secrets)
+.env
+
+# Output Files
+csv_out/
+sql_dynamic/
+
+# IDE
+.idea/
